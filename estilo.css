@@ -176,7 +176,7 @@ blockquote{margin:0}blockquote p{font-size:clamp(1.5rem,2.3vw,2.1rem);line-heigh
 .onde figure{margin:0}.onde figure img,.onde iframe{display:block;width:100%;height:clamp(320px,36vw,520px);object-fit:cover;border:0;border-radius:var(--raio);background:var(--gelo)}
 .onde-dados{grid-column:1/-1;display:grid;grid-template-columns:auto auto 1fr;gap:24px clamp(32px,6vw,104px);align-items:center;background:var(--gelo);border-radius:var(--raio);padding:clamp(24px,3vw,44px) max(22px,calc(var(--recuo) - var(--margem)))}
 address{font-style:normal}address strong{font-size:1.25rem}
-.onde-dados dl>div{display:flex;gap:18px;justify-content:space-between}.onde-dados dt{font-weight:600}
+.onde-dados dl{display:grid;grid-template-columns:auto auto;gap:4px 24px;justify-content:start}.onde-dados dl>div{display:contents}.onde-dados dt{font-weight:600}
 .onde-dados .acoes{justify-content:flex-end}.onde-dados .botao{min-height:52px;padding:0 26px}
 
 .rodape{margin:var(--margem);border-radius:var(--raio);background:var(--marinho);color:#fff;padding:clamp(40px,5vw,80px) max(22px,calc(var(--recuo) - var(--margem))) 32px}
@@ -222,3 +222,4 @@ address{font-style:normal}address strong{font-size:1.25rem}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 @media(max-width:640px) and (max-height:700px){.abertura{min-height:510px}.abertura-lado p{font-size:1rem;line-height:1.4;max-width:none;margin-bottom:14px}.fundo{object-position:64% 30%}}
+@media(max-width:360px){.capa>div,.primeira>div{padding-inline:20px}.botao{padding:0 18px}}
